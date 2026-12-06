@@ -1,4 +1,4 @@
-## EXP 5 – COMPARING PROMPTING TECHNIQUES THROUGH ENGINEERING PROBLEM-SOLVING SCENARIOS
+# EXP 5 – COMPARING PROMPTING TECHNIQUES THROUGH ENGINEERING PROBLEM-SOLVING SCENARIOS
 
 ### DATE: 6/12/26
 ### REGISTER NUMBER: 212225040318
@@ -165,4 +165,4 @@ The actual system performance should be verified through hardware testing and me
 
 Thus, different prompting techniques were applied to the selected engineering problem. The responses generated using naïve and improved prompts were compared based on quality, accuracy, completeness, clarity, feasibility and usefulness. The experiment shows that clear and well-structured prompts can produce more useful AI-generated solutions for engineering problems.
 
-## RESULT: The prompt for the above said problem executed successfully
+# RESULT: The prompt for the above said problem executed successfully
